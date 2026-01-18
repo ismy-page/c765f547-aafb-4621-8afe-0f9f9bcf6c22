@@ -6,7 +6,8 @@
   const out = document.getElementById("ctaResult");
   if (btn && out) {
     btn.addEventListener("click", () => {
-      out.textContent = "Lovely choice. Now tailor the words and colors to your story.";
+      out.textContent = "Thanks — I’ll reply within one business day. Include jurisdictions and timing if you can.";
     });
   }
 })();
+
